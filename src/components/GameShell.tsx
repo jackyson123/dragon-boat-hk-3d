@@ -173,6 +173,7 @@ export default function GameShell() {
     (nextMode: ModeId = modeRef.current, nextSkin: SkinId = skinRef.current) => {
       const scene = sceneRef.current;
       if (!scene) return;
+      scene.soundEngine.ui();
       modeRef.current = nextMode;
       skinRef.current = nextSkin;
       setModeState(nextMode);
@@ -224,6 +225,7 @@ export default function GameShell() {
 
   const chooseSkin = useCallback(
     (next: SkinId) => {
+      sceneRef.current?.soundEngine.ui();
       skinRef.current = next;
       setSkinState(next);
       commitSave(persistSkin(saveRef.current, next));
@@ -233,6 +235,7 @@ export default function GameShell() {
   );
 
   const chooseMode = useCallback((next: ModeId) => {
+    sceneRef.current?.soundEngine.ui();
     modeRef.current = next;
     setModeState(next);
   }, []);
