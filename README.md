@@ -2,6 +2,8 @@
 
 > 一槳一鼓，划出維港。跟住鼓點划龍舟，喺夕陽同中環天際線前面衝線。
 
+**Play now → [dragon-boat-hk-3d.vercel.app](https://dragon-boat-hk-3d.vercel.app)**
+
 A one-touch 3D rhythm racer across Victoria Harbour at sunset. Hit the drum on the beat to
 drive your dragon boat, steer around buoys and ferry wash, collect golden lanterns, and hold
 a combo long enough to trigger a Fever Burst. Built with Next.js 15, TypeScript and Three.js;
